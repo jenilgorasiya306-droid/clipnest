@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClipNest - Free Public Video Saver Tool</title>
+  <meta name="description" content="ClipNest is a fast, clean and mobile-friendly tool to help users save their own or permitted public video links for personal use. Paste a link and start quickly." />
+  <meta name="keywords" content="public video saver, social video helper, reel saver, video link tool, online media saver" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://example.com/" />
+  <meta property="og:title" content="ClipNest - Free Public Video Saver Tool" />
+  <meta property="og:description" content="Fast, clean and mobile-friendly public media saver landing page." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-image.svg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"ClipNest","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","description":"A clean public video link helper for personal and permitted use.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="ClipNest Home">
+      <span class="logo"><svg viewBox="0 0 64 64" role="img"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#g)"/><path d="M24 18h18a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8H24a10 10 0 0 1 0-20h20" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/><path d="M29 29l12 7-12 7z" fill="white"/></svg></span>
+      <span>ClipNest</span>
+    </a>
+    <nav><a href="#how">How it works</a><a href="#features">Features</a><a href="#faq">FAQ</a><a class="pill" href="#tool">Try Now</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Fast • Mobile Friendly • SEO Ready</p>
+        <h1>Save permitted public video links in seconds.</h1>
+        <p class="lead">ClipNest is a clean download-style landing page made for high trust, fast loading and AdSense-ready presentation. Use only for your own content or content you have permission to save.</p>
+        <div class="trust"><span>⚡ Fast UI</span><span>🔒 No account needed</span><span>📱 Works on mobile</span></div>
+      </div>
+      <div id="tool" class="download-card">
+        <h2>Paste your public media link</h2>
+        <p>Enter a link below. Backend/API integration is required for real downloads.</p>
+        <form onsubmit="return fakeSubmit(event)">
+          <input id="mediaUrl" type="url" placeholder="Paste public video URL here..." required />
+          <button type="submit">Start</button>
+        </form>
+        <div id="result" class="result" hidden>✅ Demo ready. Connect a legal backend/API to enable real processing.</div>
+        <small>By using this tool, you agree to use it only for legal, personal and permitted content.</small>
+      </div>
+    </section>
+
+    <section class="steps" id="how">
+      <h2>How to use ClipNest</h2>
+      <div class="grid three">
+        <article><b>1</b><h3>Copy link</h3><p>Copy the URL of your own or permitted public media.</p></article>
+        <article><b>2</b><h3>Paste URL</h3><p>Paste it into the input box and click start.</p></article>
+        <article><b>3</b><h3>Save safely</h3><p>Use the content only according to copyright and platform rules.</p></article>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div><p class="eyebrow">Why users like it</p><h2>Built for a premium first impression</h2><p>Modern spacing, strong CTA, clean FAQ and legal pages help build trust with users and ad networks.</p></div>
+      <div class="grid two">
+        <article>🚀 <h3>Lightning-fast design</h3><p>Static HTML/CSS/JS loads quickly on most hosting platforms.</p></article>
+        <article>🧭 <h3>SEO structure</h3><p>Meta tags, canonical URL, schema markup, sitemap and robots file included.</p></article>
+        <article>💰 <h3>AdSense space</h3><p>Ad placeholder areas are included without disturbing user experience.</p></article>
+        <article>🛡️ <h3>Safer disclaimer</h3><p>Clear permission-first messaging to reduce copyright risk.</p></article>
+      </div>
+    </section>
+
+    <section class="adbox">Advertisement Area<br><small>Place AdSense code here after approval</small></section>
+
+    <section class="faq" id="faq">
+      <h2>Frequently asked questions</h2>
+      <details open><summary>Is ClipNest free?</summary><p>Yes, this template is free to use. You can monetize your website with approved ads or affiliate links.</p></details>
+      <details><summary>Can I download any video?</summary><p>No. Only save your own content or content where you have permission. Do not use it for copyrighted or private content.</p></details>
+      <details><summary>Will it rank on Google?</summary><p>SEO files are included, but ranking depends on helpful content, speed, backlinks, domain age and consistent updates.</p></details>
+      <details><summary>Is backend included?</summary><p>This is a frontend template. A legal backend/API must be connected for real processing.</p></details>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand mini"><span class="logo small"></span><span>ClipNest</span></div>
+    <p>Use ClipNest only for legal, personal and permitted content. We do not host copyrighted media.</p>
+    <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></nav>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
